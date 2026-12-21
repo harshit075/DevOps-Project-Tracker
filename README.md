@@ -5,7 +5,7 @@ A modern full-stack web application for DevOps engineers to monitor pipelines, d
 ---
 
 ## 📸 Overview
-
+##
 The application features:
 - **Hero Page** — 3D CI/CD pipeline animation with Framer Motion text effects
 - **Dashboard** — Real-time metrics, deployment frequency charts, pipeline success rates
